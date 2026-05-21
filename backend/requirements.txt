@@ -1,0 +1,16 @@
+# Versions compatibles Python 3.12 / 3.13 / 3.14
+flask>=3.0.0
+flask-cors>=4.0.0
+flask-sqlalchemy>=3.1.1
+flask-jwt-extended>=4.6.0
+werkzeug>=3.0.1
+requests>=2.31.0
+python-dotenv>=1.0.0
+Pillow>=10.4.0
+PyPDF2>=3.0.1
+qrcode[pil]>=7.4.2
+
+# APIs externes (optionnelles — fallback demo si non configurées)
+# google-cloud-vision>=3.5.0
+# twilio>=8.10.0
+# reportlab>=4.0.7
